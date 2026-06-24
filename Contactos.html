@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Ílhavo - Contactos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Município de Ílhavo</h1>
+    <p>O Mar por Tradição</p>
+  </header>
+
+  <nav>
+    <ul id="menuLista">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="historia.html">História</a></li>
+      <li><a href="pontos-turisticos.html">Pontos Turísticos</a></li>
+      <li><a href="cultura.html">Cultura e Tradições</a></li>
+      <li><a href="contactos.html" class="active">Contactos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <div class="card">
+      <h2>Informações úteis</h2>
+      <p><b>Câmara Municipal de Ílhavo</b></p>
+      <p>Praça da República, 3830-170 Ílhavo, Portugal</p>
+      <p>Telefone: (+351) 234 320 600</p>
+      <p>Site oficial: www.cm-ilhavo.pt</p>
+    </div>
+
+    <div class="card">
+      <h2>Envia-nos uma mensagem</h2>
+      <form id="formContacto" onsubmit="return validarFormulario()">
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+
+        <button type="submit">Enviar</button>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Trabalho TIC 2026 &mdash; Site sobre o Município de Ílhavo</p>
+    <p>Página atualizada em: <span id="data-atual"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

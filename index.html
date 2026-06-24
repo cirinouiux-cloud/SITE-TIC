@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Ílhavo - Página Inicial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Município de Ílhavo</h1>
+    <p>O Mar por Tradição</p>
+  </header>
+
+  <nav>
+    <ul id="menuLista">
+      <li><a href="index.html" class="active">Início</a></li>
+      <li><a href="historia.html">História</a></li>
+      <li><a href="pontos-turisticos.html">Pontos Turísticos</a></li>
+      <li><a href="cultura.html">Cultura e Tradições</a></li>
+      <li><a href="contactos.html">Contactos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <div class="card">
+      <h2>Bem-vindo a Ílhavo</h2>
+      <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Farol_da_Barra_%C3%8Dlhavo.jpg" alt="Farol da Barra em Ílhavo">
+      <p>
+        Ílhavo é um município português situado no distrito de Aveiro, na região Centro de Portugal,
+        com cerca de 75 km² e à volta de 40 mil habitantes. O concelho está dividido em quatro freguesias:
+        Ílhavo (sede de concelho), Gafanha da Nazaré, Gafanha da Encarnação e Gafanha do Carmo.
+      </p>
+      <p>
+        A vila está duplamente ligada à Ria de Aveiro e ao Oceano Atlântico, o que moldou desde sempre
+        a vida dos seus habitantes em torno da pesca, especialmente da pesca do bacalhau na distante Terra Nova.
+        Hoje em dia, Ílhavo é conhecida pelas suas praias, pela fábrica de porcelanas Vista Alegre e
+        por um riquíssimo património marítimo.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Sabias que...</h2>
+      <p id="curiosidade">Carrega no botão para descobrir uma curiosidade!</p>
+      <button onclick="mostrarCuriosidade()">Mostrar curiosidade</button>
+    </div>
+
+    <div class="card">
+      <h2>Em destaque</h2>
+      <div class="galeria">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Palheiros%20da%20Costa%20Nova.jpg" alt="Palheiros da Costa Nova">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20Alegre%2C%20Ilhavo%2C%20Portugal%20(2).jpg" alt="Fábrica Vista Alegre">
+      </div>
+    </div>
+
+    <p id="contador"></p>
+
+  </main>
+
+  <footer>
+    <p>Trabalho TIC 2026 &mdash; Site sobre o Município de Ílhavo</p>
+    <p>Página atualizada em: <span id="data-atual"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

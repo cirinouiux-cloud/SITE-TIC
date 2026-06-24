@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Ílhavo - Pontos Turísticos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Município de Ílhavo</h1>
+    <p>O Mar por Tradição</p>
+  </header>
+
+  <nav>
+    <ul id="menuLista">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="historia.html">História</a></li>
+      <li><a href="pontos-turisticos.html" class="active">Pontos Turísticos</a></li>
+      <li><a href="cultura.html">Cultura e Tradições</a></li>
+      <li><a href="contactos.html">Contactos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <div class="card">
+      <h2>Galeria</h2>
+      <img id="imagemPrincipal" src="https://commons.wikimedia.org/wiki/Special:FilePath/Farol_da_Barra_%C3%8Dlhavo.jpg" alt="Imagem principal">
+      <div class="galeria">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Farol_da_Barra_%C3%8Dlhavo.jpg" alt="Farol da Barra" onclick="trocarImagem(this.src)" style="width:120px; cursor:pointer;">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Palheiros%20da%20Costa%20Nova.jpg" alt="Palheiros da Costa Nova" onclick="trocarImagem(this.src)" style="width:120px; cursor:pointer;">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20Alegre%2C%20Ilhavo%2C%20Portugal%20(2).jpg" alt="Vista Alegre" onclick="trocarImagem(this.src)" style="width:120px; cursor:pointer;">
+      </div>
+      <p><i>Clica numa miniatura para mudares a imagem principal.</i></p>
+    </div>
+
+    <div class="card">
+      <h2>Farol da Barra</h2>
+      <p>
+        Localizado na Praia da Barra, é o farol mais alto de Portugal, com 62 metros de altura,
+        elevando-se 66 metros acima do nível médio do mar. Está em funcionamento desde 1893 e
+        pode ser visitado às quartas-feiras, entre as 14h e as 17h.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Palheiros da Costa Nova</h2>
+      <p>
+        As famosas casas listadas a preto, vermelho ou azul com branco, alinhadas junto à praia
+        da Costa Nova, eram originalmente usadas para guardar material de pesca. Tornaram-se um
+        dos cartões postais mais conhecidos de Portugal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Museu Marítimo de Ílhavo</h2>
+      <p>
+        Conta a história da pesca do bacalhau à linha nos mares gelados do Atlântico Norte.
+        Inclui também um aquário com bacalhaus vivos e, nas proximidades, o Navio Museu Santo André,
+        antigo bacalhoeiro ancorado no Jardim Oudinot, na Gafanha da Nazaré.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Fábrica e Museu da Vista Alegre</h2>
+      <p>
+        Fundada em 1824, a Vista Alegre é uma das fábricas de porcelana mais prestigiadas da Europa.
+        O museu conta a história de quase dois séculos de produção artística e o bairro histórico
+        à volta da fábrica vale uma visita com calma.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Trabalho TIC 2026 &mdash; Site sobre o Município de Ílhavo</p>
+    <p>Página atualizada em: <span id="data-atual"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
